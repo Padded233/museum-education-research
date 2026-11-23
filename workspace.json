@@ -316,9 +316,83 @@
       "checkedAt": "",
       "revision": 1,
       "screening": "题名与索引摘要同时包含：博物馆/文化遗产、儿童/小学、教育/学习；适用性仍待全文核验。"
+    },
+    {
+      "id": "oa-W7235012467",
+      "title": "Enhancing cultural heritage awareness through place-based art education: a study with primary school students",
+      "subtitle": "Enhancing cultural heritage awareness through place-based art education: a study with primary school students",
+      "authors": "Mustafa Erol；Mustafa Başaran；Talat Aytan；Yunus Emre Demirbaş",
+      "source": "Humanities and Social Sciences Communications",
+      "url": "https://doi.org/10.1057/s41599-026-09666-8",
+      "doi": "10.1057/s41599-026-09666-8",
+      "date": "2026-11-17",
+      "ages": [],
+      "topics": [],
+      "type": "待分类",
+      "strength": "待评估",
+      "status": "待核验",
+      "findings": "已获取索引书目信息，研究对象、方法与结论待核验。",
+      "advantages": "待审读研究方法。",
+      "limits": "自动检索候选，尚未确认小学适用性。",
+      "advice": "核验一手原文后补充课程与图册转化建议。",
+      "location": "OpenAlex索引：https://openalex.org/W7235012467；研究原文定位待核验。",
+      "pending": "核对作者、发表信息、研究对象与方法；确认小学适用性，补充原文出处与重复数据集检查。",
+      "reading": false,
+      "applied": false,
+      "notes": "检索词：museum hands-on elementary evaluation",
+      "checkedAt": "",
+      "revision": 1,
+      "screening": "题名与索引摘要同时包含：博物馆/文化遗产、儿童/小学、教育/学习；适用性仍待全文核验。"
     }
   ],
   "events": [
+    {
+      "id": "2f27313b-1f57-4846-bd7c-230261df75a3",
+      "record_id": null,
+      "type": "检索更新",
+      "created_at": "2026-11-23T02:24:56.124Z",
+      "at": "2026-11-23T02:24:56.124Z",
+      "added": 1,
+      "skipped": 1,
+      "irrelevant": 75,
+      "failures": [],
+      "mode": "OpenAlex小学博物馆教育候选检索"
+    },
+    {
+      "id": "70c7a1df-ac99-4a2d-a650-b63cb71d0960",
+      "record_id": "oa-W7235012467",
+      "type": "自动收集候选",
+      "title": "Enhancing cultural heritage awareness through place-based art education: a study with primary school students",
+      "after": {
+        "id": "oa-W7235012467",
+        "title": "Enhancing cultural heritage awareness through place-based art education: a study with primary school students",
+        "subtitle": "Enhancing cultural heritage awareness through place-based art education: a study with primary school students",
+        "authors": "Mustafa Erol；Mustafa Başaran；Talat Aytan；Yunus Emre Demirbaş",
+        "source": "Humanities and Social Sciences Communications",
+        "url": "https://doi.org/10.1057/s41599-026-09666-8",
+        "doi": "10.1057/s41599-026-09666-8",
+        "date": "2026-11-17",
+        "ages": [],
+        "topics": [],
+        "type": "待分类",
+        "strength": "待评估",
+        "status": "待核验",
+        "findings": "已获取索引书目信息，研究对象、方法与结论待核验。",
+        "advantages": "待审读研究方法。",
+        "limits": "自动检索候选，尚未确认小学适用性。",
+        "advice": "核验一手原文后补充课程与图册转化建议。",
+        "location": "OpenAlex索引：https://openalex.org/W7235012467；研究原文定位待核验。",
+        "pending": "核对作者、发表信息、研究对象与方法；确认小学适用性，补充原文出处与重复数据集检查。",
+        "reading": false,
+        "applied": false,
+        "notes": "检索词：museum hands-on elementary evaluation",
+        "checkedAt": "",
+        "revision": 1,
+        "screening": "题名与索引摘要同时包含：博物馆/文化遗产、儿童/小学、教育/学习；适用性仍待全文核验。"
+      },
+      "revision": 1,
+      "created_at": "2026-11-23T02:24:57.506Z"
+    },
     {
       "id": "8c99b778-9d9c-41ae-934b-b80f3162fd07",
       "record_id": null,
@@ -982,15 +1056,15 @@
       "label": "每周一北京时间上午，待GitHub任务启用"
     },
     "lastDiscovery": {
-      "at": "2026-11-16T02:28:12.118Z",
-      "added": 2,
-      "skipped": 0,
-      "irrelevant": 139,
+      "at": "2026-11-23T02:24:56.124Z",
+      "added": 1,
+      "skipped": 1,
+      "irrelevant": 75,
       "failures": [],
       "mode": "OpenAlex小学博物馆教育候选检索"
     }
   },
-  "updatedAt": "2026-11-16T02:28:12.118Z",
+  "updatedAt": "2026-11-23T02:24:56.124Z",
   "excludedCandidates": [
     {
       "record": {

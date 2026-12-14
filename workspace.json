@@ -455,6 +455,18 @@
   ],
   "events": [
     {
+      "id": "2666f1be-766e-4ceb-becd-a8ebdc5fee45",
+      "record_id": null,
+      "type": "检索更新",
+      "created_at": "2026-12-14T15:43:02.236Z",
+      "at": "2026-12-14T15:43:02.236Z",
+      "added": 0,
+      "skipped": 0,
+      "irrelevant": 71,
+      "failures": [],
+      "mode": "OpenAlex小学博物馆教育候选检索"
+    },
+    {
       "id": "968b72fb-bd76-40a0-85c2-89526b41a898",
       "record_id": null,
       "type": "检索更新",
@@ -1328,15 +1340,15 @@
       "label": "每周一北京时间上午，待GitHub任务启用"
     },
     "lastDiscovery": {
-      "at": "2026-12-07T09:52:54.028Z",
-      "added": 4,
-      "skipped": 1,
-      "irrelevant": 87,
+      "at": "2026-12-14T15:43:02.236Z",
+      "added": 0,
+      "skipped": 0,
+      "irrelevant": 71,
       "failures": [],
       "mode": "OpenAlex小学博物馆教育候选检索"
     }
   },
-  "updatedAt": "2026-12-07T09:52:54.028Z",
+  "updatedAt": "2026-12-14T15:43:02.236Z",
   "excludedCandidates": [
     {
       "record": {
